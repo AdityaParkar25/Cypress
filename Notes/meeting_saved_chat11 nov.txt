@@ -1,0 +1,96 @@
+20:00:49 From Trainings to Everyone:
+	Hi All,	Good Evening!
+20:01:14 From Trainings to Everyone:
+	We will start at 8.05pm. Thanks!
+20:12:10 From Trainings to Everyone:
+	cypress.io
+20:19:45 From Trainings to Everyone:
+	https://docs.cypress.io/app/get-started/why-cypress
+20:29:23 From Trainings to Everyone:
+	git clone https://github.com/DD-TestEningeer/Cypress-Web-Automation-SA2506029.git
+20:30:42 From Aditya Parkar to Hosts and panelists:
+	'git' is not recognized as an internal or external command,	operable program or batch file.
+20:30:49 From Aditya Parkar to Hosts and panelists:
+	Yes git is not installed
+20:31:32 From Aditya Parkar to Hosts and panelists:
+	Done
+20:34:11 From Aditya Parkar to Hosts and panelists:
+	done
+20:37:32 From Trainings to Everyone:
+	npm install cypress --save-dev
+20:39:41 From Aditya Parkar to Hosts and panelists:
+	Yes
+20:40:07 From Aditya Parkar to Hosts and panelists:
+	yes
+20:40:38 From Trainings to Everyone:
+	npm install cypress --save-dev
+20:43:27 From Aditya Parkar to Hosts and panelists:
+	The loading symbol on next line means its installing cypress right?
+20:45:14 From Trainings to Everyone:
+	1) create an empty folder in your pc / laptop	2) Open the same folder with Visual Studio 	3) Install the Cypress using Terminal with cmd  - 	npm install cypress --save-dev
+20:46:26 From Trainings to Everyone:
+	npx cypress open
+20:47:10 From Aditya Parkar to Hosts and panelists:
+	"42 packages are looking for funding" sir do we need to take any action on this?
+20:48:14 From Trainings to Everyone:
+	npx cypress open
+20:49:16 From Trainings to Everyone:
+	1) Create an empty folder in your pc / laptop	2) Open the same folder with Visual Studio 	3) Install the Cypress using Terminal with cmd  		npm install cypress --save-dev 		4) Open Cypress tool using 		npx cypress open
+20:51:15 From Trainings to Everyone:
+	npm install cypress --save-dev
+20:51:22 From Trainings to Everyone:
+	npx cypress open
+21:01:44 From Aditya Parkar to Hosts and panelists:
+	Not loaded yet
+21:02:29 From Aditya Parkar to Hosts and panelists:
+	yes
+21:04:07 From Aditya Parkar to Hosts and panelists:
+	Same version
+21:04:57 From Trainings to Everyone:
+	chrome://settings/help
+21:06:35 From Aditya Parkar to Hosts and panelists:
+	done
+21:09:28 From Trainings to Everyone:
+	1) Create an empty folder in your pc / laptop	2) Open the same folder with Visual Studio 	3) Install the Cypress using Terminal with cmd  	npm install cypress --save-dev 	4) Open Cypress tool using 	npx cypress open	5) Click on the End2End Testing option => config files 	6) Click on Continue button => Choose a browser options	7) Choose any browser e.g. Chrome 	8) Click on "StartEnd2end Testing" button => Chrome Browser 	9) Click on "Sample Examples" ==> Sample tests 	10) Execute your sample todo.cy.js test
+21:18:19 From Trainings to Everyone:
+	https://dd-countdown-timer.vercel.app/
+21:21:36 From Trainings to Everyone:
+	https://github.com/DD-TestEningeer/Cypress-Web-Automation-SA2506029
+21:26:40 From Trainings to Everyone:
+	https://nodejs.org/en/download/
+21:31:20 From Aditya Parkar to Hosts and panelists:
+	Yes sir
+21:33:39 From Aditya Parkar to Hosts and panelists:
+	js
+21:34:44 From Aditya Parkar to Hosts and panelists:
+	Sir can you please show testcase creation once again
+21:41:13 From Aditya Parkar to Hosts and panelists:
+	yes
+21:43:48 From Aditya Parkar to Hosts and panelists:
+	api
+21:58:06 From Aditya Parkar to Hosts and panelists:
+	Its like testNG
+22:02:40 From Aditya Parkar to Hosts and panelists:
+	npx cypress open
+22:03:07 From Aditya Parkar to Hosts and panelists:
+	select e2e
+22:06:14 From Aditya Parkar to Hosts and panelists:
+	.cy.js
+22:08:02 From Aditya Parkar to Hosts and panelists:
+	it()
+22:10:50 From Aditya Parkar to Hosts and panelists:
+	it()
+22:18:07 From Aditya Parkar to Hosts and panelists:
+	click on it
+22:25:34 From Trainings to Everyone:
+	// this is the first test case to open the url		const { describe } = require("node:test");		// test suite => packages => com.demo.tests		// Test Suite => Group of test cases	// 1) test suite name	// 2) callback function => test cases		describe('Web_Automation', () => {	  // add test cases to the test suite	  it('Test Case 1: Open the Google URL', () => {	    // cy => Cypress driver	    // visit() => open the URL		    cy.visit('https://www.google.com'); // 	  });	});
+22:28:19 From Trainings to Everyone:
+	npm install cypress --save-dev
+22:30:54 From Trainings to Everyone:
+	node -v
+22:31:10 From Trainings to Everyone:
+	npm -v
+22:32:09 From Trainings to Everyone:
+	npm install
+22:33:02 From Trainings to Everyone:
+	npm install --force

@@ -1,0 +1,30 @@
+20:00:35 From Trainings to Everyone:
+	Hi All,	Good Evening!
+20:00:49 From Trainings to Everyone:
+	We will start in the next 5 mins. Thanks!
+20:13:44 From Aditya Parkar to Hosts and panelists:
+	tagname
+20:29:54 From Trainings to Everyone:
+	https://docs.cypress.io/
+20:30:11 From Aditya Parkar to Hosts and panelists:
+	its an error
+20:30:22 From Aditya Parkar to Hosts and panelists:
+	cloudflare was facing major outage today
+20:36:51 From Aditya Parkar to Hosts and panelists:
+	no
+20:38:19 From Aditya Parkar to Hosts and panelists:
+	cypress-xpath
+20:41:10 From Aditya Parkar to Hosts and panelists:
+	npx cypress open
+20:48:42 From Aditya Parkar to Hosts and panelists:
+	id
+20:48:46 From Aditya Parkar to Hosts and panelists:
+	xpath
+20:48:51 From Aditya Parkar to Hosts and panelists:
+	tagname
+21:51:07 From Trainings to Everyone:
+	https://github.com/DD-TestEningeer/cypress-demo/wiki/Cypress-Assertions-%E2%80%93-Complete-Documentation
+21:54:10 From Aditya Parkar to Hosts and panelists:
+	like testNG
+22:25:28 From Trainings to Everyone:
+	Assertions and Actions		Github - https://github.com/DD-TestEningeer/Cypress-Web-Automation-SA2506029			Wiki - https://github.com/DD-TestEningeer/cypress-demo/wiki

@@ -1,0 +1,20 @@
+20:00:45 From Trainings to Everyone:
+	Hi All,
+20:00:49 From Trainings to Everyone:
+	Good evening!
+20:01:04 From Trainings to Everyone:
+	We will start in the next 5 mins. Thanks!
+20:50:03 From Trainings to Everyone:
+	https://github.com/DD-TestEningeer/cypress-demo/wiki/Cypress-%E2%80%93-Interacting-with-Web-Elements
+20:54:18 From Aditya Parkar to Hosts and panelists:
+	TakeScreenshot
+21:44:38 From Trainings to Everyone:
+	npm install mochawesome --save-dev
+21:53:55 From Trainings to Everyone:
+	const { defineConfig } = require("cypress");		module.exports = defineConfig({	  e2e: {	    setupNodeEvents(on, config) {	      // Node event listeners can go here	    },	    screenshotOnRunFailure: true	  },	  video: true,	  screenshotsFolder: "cypress/screenshots",	  downloadsFolder: "cypress/downloads"	});
+22:01:03 From Trainings to Everyone:
+	describe('template spec', () => {	  it('passes', () => {	    cy.visit('https://example.cypress.io')	  })			    it('failure', () => {	    cy.visit('https://example.cypress.io')		    cy.get('.navbar-brand').should('have.text', 'cypress.com')		  })	  	})
+22:39:08 From Aditya Parkar to Hosts and panelists:
+	Sir will you share interview questions based on javascript cypress?
+22:40:26 From Aditya Parkar to Hosts and panelists:
+	less lines of code and simplistic methods

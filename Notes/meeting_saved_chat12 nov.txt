@@ -1,0 +1,24 @@
+20:00:36 From Trainings to Everyone:
+	Hi All,	Good Evening!	We will start at 8.05pm. Thanks!
+20:23:16 From Aditya Parkar to Hosts and panelists:
+	pass
+20:24:14 From Aditya Parkar to Hosts and panelists:
+	20
+20:29:50 From Aditya Parkar to Hosts and panelists:
+	.get
+20:39:20 From Aditya Parkar to Hosts and panelists:
+	using it()
+21:02:10 From Trainings to Everyone:
+	https://github.com/DD-TestEningeer/Cypress-Web-Automation-SA2506029?tab=readme-ov-file#-learning-objectives
+21:51:53 From Aditya Parkar to Hosts and panelists:
+	sendkeys()
+21:53:57 From Aditya Parkar to Hosts and panelists:
+	id
+21:55:51 From Aditya Parkar to Hosts and panelists:
+	no
+22:08:03 From Aditya Parkar to Hosts and panelists:
+	it( ) is not included when we use hooks?
+22:08:56 From Trainings to Everyone:
+	https://dd-demo-tau.vercel.app/login.html
+22:09:09 From Trainings to Everyone:
+	https://github.com/DD-TestEningeer/Cypress-Web-Automation-SA2506029?tab=readme-ov-file#-learning-objectives
